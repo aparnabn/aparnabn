@@ -28,7 +28,7 @@ I lead Cloud Validation across compute, networking, storage, and GPU infrastruct
 > - **Harnesses & verification loops:** agents iterate autonomously against automated test suites, linters, smoke tests, and contract checks until the verification loop goes green
 > - **Specialist sub-agents & swarms:** complex work is decomposed across focused sub-agents and parallel agent swarms (build, test, adversarial review, documentation) under an orchestrator
 > - **Release-grade validation:** I review the architecture, challenge edge cases, and validate the final system the way I would sign off a production release
-> - 
+
 ## 📫 Connect
 
 - LinkedIn: [<your-linkedin-url>](https://www.linkedin.com/in/aparna-narayan-4964a624/)
