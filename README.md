@@ -31,5 +31,5 @@ I lead Cloud Validation across compute, networking, storage, and GPU infrastruct
 
 ## 📫 Connect
 
-- LinkedIn: [<your-linkedin-url>](https://www.linkedin.com/in/aparna-narayan-4964a624/)
+- LinkedIn: (https://www.linkedin.com/in/aparna-narayan-4964a624/)
 - Email: aparnabn@gmail.com
