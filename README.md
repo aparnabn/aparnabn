@@ -2,8 +2,8 @@
 
 **Cloud Validation & AI Engineering Leader — expanding from cloud and GPU platform validation into developer tooling, RAG chatbots, MCP & AI initiatives, and customer scaling.**
 
-I lead Cloud Validation across compute, networking, storage, and GPU infrastructure, and my role has expanded well beyond quality into building internal developer tooling, driving RAG chatbots and MCP-powered AI initiatives, and owning customer scaling from PoC to production readiness. Increasingly, I build directly through AI-directed "vibe coding": I define the problem, architecture, and acceptance criteria, direct AI agents to generate the code, and validate every system like a production release. This profile is where those projects live.
----
+**I lead Cloud Validation across compute, networking, storage, and GPU infrastructure, and my role has expanded well beyond quality into building internal developer tooling, driving RAG chatbots and MCP-powered AI initiatives, and owning customer scaling from PoC to production readiness. Increasingly, I build directly through AI-directed "vibe coding": I define the problem, architecture, and acceptance criteria, direct AI agents to generate the code, and validate every system like a production release. This profile is where those projects live.
+**
 
 ## 🚀 Featured projects
 
