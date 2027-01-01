@@ -1,6 +1,6 @@
 # Hi, I'm Aparna 👋
 
-**Cloud Validation & AI Engineering Leader — expanding from cloud and GPU platform validation into developer tooling, RAG chatbots, MCP & AI initiatives, and customer scaling.**
+**Cloud platform readiness & AI Engineering Leader — expanding from cloud and GPU platform validation into developer tooling, RAG chatbots, MCP & AI initiatives, and customer scaling.**
 
 I lead Cloud Validation across compute, networking, storage, and GPU infrastructure, and my role has expanded well beyond quality into building internal developer tooling, driving RAG chatbots and MCP-powered AI initiatives, and owning customer scaling from PoC to production readiness. Rather than ad-hoc prompting, I build through **outcome-directed agentic engineering** — combining structured harnesses, automated verification loops, specialist sub-agents, and multi-agent swarms to take systems from architecture to production-grade validation. This profile is where those projects live.
 
